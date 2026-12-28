@@ -1,0 +1,7 @@
+﻿Ranking or rule,Observed mismatches,Positive-window mismatches,Skipped with a witness,Skipped with a training example
+Random,36 / 16,5 / 6,"886 / 1,030",709 / 777
+Log loss reduction,45 / 16,7 / 6,850 / 998,691 / 771
+Weighted benefit,30 / 12,2 / 1,738 / 877,579 / 657
+Additional warning score,7 / 6,1 / 1,528 / 672,404 / 488
+Vehicle risk,1 / 1,0 / 0,328 / 435,221 / 273
+Constrained search,0 / 0,0 / 0,0 / 0,0 / 0

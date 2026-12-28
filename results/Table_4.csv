@@ -1,0 +1,11 @@
+﻿Selection step or unit,Approach,Return
+Seven successive rows in one drive,"193,958","193,958"
+All samples within segment,"60,467","52,241"
+One-second intervals,"60,467","52,240"
+Valid position and positive speed,"60,457","51,890"
+Four in-lane samples,"59,902","51,173"
+Drives with eligible decisions,264,263
+Decisions with valid gaze,"42,807","35,820"
+Positive windows,251,310
+Negative windows,"59,651","50,863"
+Departure events (drivers involved),88 (24),109 (28)

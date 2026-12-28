@@ -1,0 +1,15 @@
+﻿Setting,Requests,Events,Vehicle only,Full access
+1 s horizon,333 / 384,88 / 109,55 / 57,56 / 59
+2 s horizon,627 / 765,88 / 109,56 / 58,59 / 62
+3 s horizon (main),"1,009 / 1,222",88 / 109,46 / 49,50 / 55
+At least two valid points,"925 / 1,062",88 / 109,46 / 49,46 / 51
+All four points valid,326 / 417,88 / 109,46 / 49,46 / 49
+Approach starts at 500 m,"943 / 1,168",86 / 109,42 / 44,44 / 45
+"One crossing, longer follow-up","1,075 / 1,316",88 / 109,48 / 47,51 / 52
+Two samples beyond one side,"999 / 1,186",47 / 64,14 / 19,14 / 21
+L2 coefficient of 0,"21,160 / 17,823",88 / 109,23 / 26,33 / 34
+L2 coefficient of 4,"929 / 1,089",88 / 109,43 / 52,46 / 60
+Learning rate of 0.05,406 / 470,88 / 109,46 / 46,49 / 52
+Learning rate of 0.15,"1,509 / 1,928",88 / 109,48 / 49,52 / 54
+40 iterations,418 / 455,88 / 109,43 / 51,47 / 59
+120 iterations,"1,421 / 1,765",88 / 109,46 / 51,50 / 55

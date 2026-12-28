@@ -1,0 +1,8 @@
+﻿Warning rule,Events covered,Lead ≥2 s,False alarm episodes,Episodes per hour
+TLC,36 / 53,2 / 4,65 / 53,3.91 / 3.73
+Vehicle model,46 / 49,10 / 16,64 / 62,3.85 / 4.36
+Fusion with vehicle fallback,38 / 42,8 / 16,71 / 54,4.27 / 3.80
+Full access or constrained search,50 / 55,11 / 20,84 / 72,5.05 / 5.07
+Availability flag,50 / 57,11 / 22,74 / 72,4.45 / 5.07
+"Vehicle model, matched",50 / 50,11 / 16,84 / 72,5.05 / 5.07
+"TLC, matched",47 / 61,2 / 5,84 / 72,5.05 / 5.07

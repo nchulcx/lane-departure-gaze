@@ -1,0 +1,7 @@
+﻿Strategy,Requests,Non-empty,Empty,Mismatches,Requests saved by constrained search (95% interval)
+Full access,"111,075","78,627","32,448",0,97.99% (97.37–98.59)
+Independent tree bound,"5,057","2,720","2,337",0,55.88% (51.45–60.43)
+Quartile partition,"4,016","2,167","1,849",0,44.45% (40.65–48.76)
+Joint search,"2,291","1,205","1,086",0,2.62% (1.68–3.80)
+Range rule,"2,238","1,175","1,063",0,0.31% (0.10–0.55)
+Constrained search,"2,231","1,173","1,058",0,Reference
